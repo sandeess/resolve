@@ -19,7 +19,7 @@ ARG VITE_ACCESS_REQUEST_URL=
 RUN npm run build
 
 
-FROM python:3.14
+FROM python:3.15
 
 ENV PYTHONUNBUFFERED=1
 
